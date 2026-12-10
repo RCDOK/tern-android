@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "version": "0.5.2",
-  "apk": "tern-android-0.5.2.apk",
-  "sha256": "4262c4208db6534da4c67b7bd8c12748663b44f3c99f766b74816d2645d48731",
-  "size": 117323,
-  "notes": "Bagong pangalan ng model sa GX10: qwen-coder (dating qwen3-coder). Kusang napapalitan ang luma sa Settings."
+  "versionCode": 10,
+  "version": "0.5.3",
+  "apk": "tern-android-0.5.3.apk",
+  "sha256": "9ca75f924bf1bd6a84d21fff8ce1940e5f7daaaf1f8f2853a933a8a39877197b",
+  "size": 117675,
+  "notes": "\"Wait for GX10\" (dating Mabait sa Tandag) gumagana na ulit sa ai.ims.net.ph: naghihintay kapag busy ang GX10."
 }

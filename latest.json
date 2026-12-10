@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "version": "0.5.1",
-  "apk": "tern-android-0.5.1.apk",
-  "sha256": "f741029cdb31b811445a057d01f380a87c41f8632f385f2eeeb1ccf212fd7e18",
-  "size": 117191,
-  "notes": "Naka-ON na ulit ang thinking sa normal mode (hindi Fast) kahit sa ai.ims.net.ph — mas maayos ang sagot ng Qwen4 sa coding."
+  "versionCode": 9,
+  "version": "0.5.2",
+  "apk": "tern-android-0.5.2.apk",
+  "sha256": "4262c4208db6534da4c67b7bd8c12748663b44f3c99f766b74816d2645d48731",
+  "size": 117323,
+  "notes": "Bagong pangalan ng model sa GX10: qwen-coder (dating qwen3-coder). Kusang napapalitan ang luma sa Settings."
 }

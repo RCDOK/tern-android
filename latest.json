@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "version": "0.5.0",
-  "apk": "tern-android-0.5.0.apk",
-  "sha256": "6f6d851272ce231f53c07fd3b8a7f60173c7859ad0be5ad06ee663cc27319546",
-  "size": 115295,
-  "notes": "Pair sa QR: i-scan ang QR ng \"tern pair\" (o Settings → About → Phone sa VS Code) para ma-set ang Server, Model at Key; magtatanong muna bago i-save"
+  "versionCode": 8,
+  "version": "0.5.1",
+  "apk": "tern-android-0.5.1.apk",
+  "sha256": "f741029cdb31b811445a057d01f380a87c41f8632f385f2eeeb1ccf212fd7e18",
+  "size": 117191,
+  "notes": "Naka-ON na ulit ang thinking sa normal mode (hindi Fast) kahit sa ai.ims.net.ph — mas maayos ang sagot ng Qwen4 sa coding."
 }
